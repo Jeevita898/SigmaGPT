@@ -1,0 +1,38 @@
+*{
+    color:#ececec;
+    font-family: Roboto , 'Open Sans' ,'Helvetica Neue' ,sans-serif;
+}
+
+body {
+
+    margin: 0;
+    padding: 0;
+}
+
+.app {
+
+    background-color: #212121;
+    display: flex;
+}
+
+.authWrapper {
+  height: 100vh;
+  background-color: #212121;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.authSwitch {
+  margin-top: 1rem;
+  margin-bottom: 25rem;
+  cursor: pointer;
+  color: #b4b4b4;
+}
+
+.authSwitch:hover {
+  color: white;
+}

@@ -1,0 +1,39 @@
+.authPage {
+  height: 100vh;
+  background-color: #212121;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.authBox {
+  background-color: #323232;
+  padding: 2rem;
+  border-radius: 12px;
+  width: 350px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.authBox h2 {
+  text-align: center;
+  color: white;
+}
+
+.authBox input {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  background-color: #212121;
+  color: white;
+}
+
+.authBox button {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  background-color: white;
+  color: black;
+  cursor: pointer;
+}
